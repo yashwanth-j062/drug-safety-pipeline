@@ -1,0 +1,16 @@
+rdkit-pypi
+deepchem
+torch
+torch-geometric
+transformers
+autogluon.tabular
+scikit-learn
+xgboost
+lightgbm
+numpy
+pandas
+matplotlib
+plotly
+streamlit
+requests
+tqdm

@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pt
+*.pth
+models/checkpoints/
+.env
+.DS_Store
